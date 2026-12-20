@@ -1,6 +1,6 @@
 ---
-name: Beneficial Ownership Data Standard (BODS) v0.3
-specification_url: https://standard.openownership.org/en/0.3.0/about/index.html
+name: Beneficial Ownership Data Standard (BODS) v0.4
+specification_url: https://standard.openownership.org/en/0.4.0/about/index.html
 tags:
 - service-referrals
 - service-design
@@ -14,7 +14,7 @@ short_description: Defines a common data format that provides a consistent way t
 
 
 
-Use the Beneficial Ownership Data Standard v0.2 to collect, use, exchange and publish beneficial ownership information.
+Use the Beneficial Ownership Data Standard v0.4 to collect, use, exchange and publish beneficial ownership information.
 
 [Read GOV.UK guidance](https://www.gov.uk/government/publications/open-standards-for-government/collect-use-and-exchange-beneficial-ownership-information) about this standard to help you:
 
